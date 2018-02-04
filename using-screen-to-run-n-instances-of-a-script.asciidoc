@@ -1,0 +1,33 @@
+### using screen to run script in background
+```less
+screen -A -m -d php-cgi -f script.php
+```
+
+### check process for scripts
+```less
+ps x | grep php-cgi
+```
+
+### reattach screen
+```less
+screen -R [id]
+```
+
+### exit screen using keyboard
+```less
+[CTRL]+[A]+[D]
+```
+
+### script for many instances
+```bash
+#!/bin/bash
+count=1
+cd /var/www/_roboti_/
+while [ $count -le 45 ]
+do
+    screen -A -m -d php _robot_1.php
+    sleep 1
+    count=`expr $count + 1`
+done
+```
+
