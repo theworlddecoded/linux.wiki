@@ -3,6 +3,11 @@
 
 ***
 
+#### 20-06-2016
+[how to color bash console](https://github.com/theworlddecoded/linux/wiki/How-to-color-bash-console)
+
+***
+
 #### 25-06-2015
 [using screen to run n instances of a script](https://github.com/theworlddecoded/linux/wiki/using-screen-to-run-n-instances-of-a-script)
 
