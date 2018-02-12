@@ -4,7 +4,7 @@
 ***
 
 #### 25-06-2015
-[basic crawler using auth](https://github.com/theworlddecoded/php/wiki/basic-crawler-using-auth)
+[using screen to run n instances of a script](https://github.com/theworlddecoded/linux/wiki/using-screen-to-run-n-instances-of-a-script)
 
 ***
 
