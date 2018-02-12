@@ -4,7 +4,12 @@
 ***
 
 #### 20-06-2016
-[how to color bash console](https://github.com/theworlddecoded/linux/wiki/How-to-color-bash-console)
+[how to color nano editor](https://github.com/theworlddecoded/linux/wiki/how-to-color-nano-editor)
+
+***
+
+#### 20-06-2016
+[how to color bash console](https://github.com/theworlddecoded/linux/wiki/how-to-color-bash-console)
 
 ***
 
