@@ -33,6 +33,11 @@
 
 ***
 
+#### 17-12-2012
+[DOS iptables basic protection](https://github.com/theworlddecoded/linux/wiki/DOS-iptables-basic-protection)
+
+***
+
 #### 06-06-2012
 [configure network boards , one for ISP and one for local network](https://github.com/theworlddecoded/linux/wiki/configure-network-boards-,-one-for-ISP-and-one-for-local-network)
 
