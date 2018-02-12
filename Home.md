@@ -19,7 +19,7 @@
 ***
 
 #### 25-06-2015
-[using screen to run n instances of a script](https://github.com/theworlddecoded/linux/wiki/using-screen-to-run-n-instances-of-a-script)
+[using screen to run N instances of a script](https://github.com/theworlddecoded/linux/wiki/using-screen-to-run-N-instances-of-a-script)
 
 ***
 
