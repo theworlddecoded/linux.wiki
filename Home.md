@@ -3,6 +3,11 @@
 
 ***
 
+#### 25-11-2016
+[useful tools](https://github.com/theworlddecoded/linux/wiki/useful-tools)
+
+***
+
 #### 20-06-2016
 [how to color nano editor](https://github.com/theworlddecoded/linux/wiki/how-to-color-nano-editor)
 
