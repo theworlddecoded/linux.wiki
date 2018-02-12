@@ -18,6 +18,11 @@
 
 ***
 
+#### 19-12-2013
+[how to do a basic research for a domain](https://github.com/theworlddecoded/linux/wiki/how-to-do-a-basic-research-for-a-domain)
+
+***
+
 #### 07-02-2013
 [full HDD problem](https://github.com/theworlddecoded/linux/wiki/FULL-HDD-problem)
 
