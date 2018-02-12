@@ -23,6 +23,11 @@
 
 ***
 
+#### 06-06-2012
+[configure network boards , one for ISP and one for local network](https://github.com/theworlddecoded/linux/wiki/configure-network-boards-,-one-for-ISP-and-one-for-local-network)
+
+***
+
 #### 20-07-2011
 [list of useful bash cmd](https://github.com/theworlddecoded/linux/wiki/list-of-useful-bash-cmd)
 
