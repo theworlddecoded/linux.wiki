@@ -28,6 +28,11 @@
 
 ***
 
+#### 05-03-2013
+[set program to start after boot using chkconfig](https://github.com/theworlddecoded/linux/wiki/set-program-to-start-after-boot-using-chkconfig)
+
+***
+
 #### 07-02-2013
 [full HDD problem](https://github.com/theworlddecoded/linux/wiki/FULL-HDD-problem)
 
