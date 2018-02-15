@@ -14,6 +14,7 @@ cp -irp html html_backup
 
 //list the network connections of your running serveres
 netstat -nptl
+netstat -n -a | grep 3306
 
 //directory size in bytes
 du -sh folder/
