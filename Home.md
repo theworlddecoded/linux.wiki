@@ -18,6 +18,11 @@
 
 ***
 
+#### 11-09-2015
+[how to convert(change extension) images using bash script](https://github.com/theworlddecoded/linux/wiki/how-to-convert(change-extension)-images-using-bash-script)
+
+***
+
 #### 25-06-2015
 [using screen to run N instances of a script](https://github.com/theworlddecoded/linux/wiki/using-screen-to-run-N-instances-of-a-script)
 
