@@ -1,3 +1,8 @@
+#### 10-11-2018
+[print bash colors code to console](https://github.com/theworlddecoded/linux/wiki/print-bash-colors-code-to-console)
+
+***
+
 #### 25-02-2018
 [save iptables rules after reboot](https://github.com/theworlddecoded/linux/wiki/save-iptables-rules-after-reboot)
 
