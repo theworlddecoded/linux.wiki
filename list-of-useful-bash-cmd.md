@@ -1,4 +1,7 @@
 ```less
+//send message to all connected users
+wall "message here"
+
 //files modified today , without the hidden ones sorted desc by modify date
 find . -not -path '*/\.*' -type f -mtime -1 -printf '%t %p \n' | more | sort -r
 
