@@ -1,4 +1,7 @@
 ```less
+// Uncomplicated firewall status
+ufw status
+
 //send message to all connected users
 wall "message here"
 
@@ -18,6 +21,9 @@ cp -irp html html_backup
 //list the network connections of your running serveres
 netstat -nptl
 netstat -n -a | grep 3306
+
+//HDD partitions information
+lsblk
 
 //directory size in bytes
 du -sh folder/
