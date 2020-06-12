@@ -64,6 +64,10 @@ zip -FF broken_archive.zip --out fixed_archive.zip
 
 //print socket statistics
 ss
+ss -tulpn
+
+//Active Internet connections (only servers)
+netstat -tulpn
 
 //display the tree of that directory
 tree
