@@ -1,4 +1,5 @@
 ```less
+
 // Uncomplicated firewall status
 ufw status
 
@@ -92,4 +93,9 @@ chage -l root
 
 //get only bg12,bg192,bg102 names from files order them and unique
 grep -ohr 'bg[0-9]\+' * | sort | uniq
+
+// some mount cmds
+mount -t ntfs /dev/sdb1/media
+mount /dev/sbd1/mnt/Storage
+
 ```
