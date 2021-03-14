@@ -26,6 +26,9 @@ netstat -n -a | grep 3306
 //HDD partitions information
 lsblk
 
+//HDD space
+df -h
+
 //directory size in bytes
 du -sh folder/
 
