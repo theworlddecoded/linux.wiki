@@ -10,3 +10,4 @@ apt-get install jnettop
 apt-get install iftop
 apt-get install pktstat
 apt-get install iptraf
+iptraf-ng //run
