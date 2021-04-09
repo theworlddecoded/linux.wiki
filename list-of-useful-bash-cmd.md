@@ -39,6 +39,15 @@ netstat -tulpn
 //search for "hello" inside current folder (all files)
 grep "hello" *
 
+// package information (version installed)
+apt-cache policy nginx
+
+// shows the free memory and swap 
+free -h
+
+// shows service status if running/PID etc ...
+systemctl status mysql.service
+
 //create folder with date in name
 mkdir folder_`date +%e-%m-%y`
 
