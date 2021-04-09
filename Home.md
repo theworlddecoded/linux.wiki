@@ -1,3 +1,8 @@
+#### 09-04-2021
+[how to move jobs in background](https://www.geeksforgeeks.org/bg-command-in-linux-with-examples/)
+
+***
+
 #### 12-22-2019
 [ufw tutorial](https://www.youtube.com/watch?v=f9-iYQ25K-g)
 
