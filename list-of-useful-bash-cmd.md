@@ -37,7 +37,7 @@ lsof -i -n -P
 netstat -tulpn
 
 //search for "hello" inside current folder (all files)
-grep "hello" *
+grep -n "hello" *
 
 // package information (version installed)
 apt-cache policy nginx
