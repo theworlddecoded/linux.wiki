@@ -34,7 +34,6 @@ du -sh folder/
 
 //list of opened ports
 lsof -i -n -P
-netstat -tulpn
 
 //search for "hello" inside current folder (all files)
 grep -n "hello" *
